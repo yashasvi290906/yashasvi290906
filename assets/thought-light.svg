@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="146" viewBox="0 0 600 146" role="img" aria-label="Today's Thought: One accurate measurement is worth a thousand expert opinions. - Grace Hopper">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="146" viewBox="0 0 600 146" role="img" aria-label="Today's Thought: The function of good software is to make the complex appear to be simple. - Grady Booch">
   <rect x="1" y="1" width="598" height="144" rx="12" fill="#EDF4FF" stroke="#022B6B" stroke-width="1.5"/>
-  <text x="32" y="28" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">TODAY'S THOUGHT  ·  Nov 30, 2026</text>
+  <text x="32" y="28" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">TODAY'S THOUGHT  ·  Dec 01, 2026</text>
   <text fill="#000000" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="17" font-style="italic" font-weight="500">
-    <tspan x="32" y="54">&quot;One accurate measurement is worth a thousand expert</tspan>
-    <tspan x="32" y="78">opinions.&quot;</tspan>
+    <tspan x="32" y="54">&quot;The function of good software is to make the complex</tspan>
+    <tspan x="32" y="78">appear to be simple.&quot;</tspan>
   </text>
-  <text x="568" y="120" text-anchor="end" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="14" font-weight="700">— Grace Hopper</text>
+  <text x="568" y="120" text-anchor="end" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="14" font-weight="700">— Grady Booch</text>
 </svg>
