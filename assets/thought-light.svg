@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="122" viewBox="0 0 600 122" role="img" aria-label="Today's Thought: Truth can only be found in one place: the code. - Robert C. Martin">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="122" viewBox="0 0 600 122" role="img" aria-label="Today's Thought: The best way to predict the future is to implement it. - David Heinemeier Hansson">
   <rect x="1" y="1" width="598" height="120" rx="12" fill="#EDF4FF" stroke="#022B6B" stroke-width="1.5"/>
-  <text x="32" y="28" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">TODAY'S THOUGHT  ·  Dec 14, 2026</text>
+  <text x="32" y="28" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">TODAY'S THOUGHT  ·  Dec 15, 2026</text>
   <text fill="#000000" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="17" font-style="italic" font-weight="500">
-    <tspan x="32" y="54">&quot;Truth can only be found in one place: the code.&quot;</tspan>
+    <tspan x="32" y="54">&quot;The best way to predict the future is to implement it.&quot;</tspan>
   </text>
-  <text x="568" y="96" text-anchor="end" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="14" font-weight="700">— Robert C. Martin</text>
+  <text x="568" y="96" text-anchor="end" fill="#022B6B" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="14" font-weight="700">— David Heinemeier Hansson</text>
 </svg>
