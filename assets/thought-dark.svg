@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="146" viewBox="0 0 600 146" role="img" aria-label="Today's Thought: Design is not just what it looks like and feels like. Design is how it works. - Steve Jobs">
-  <rect x="1" y="1" width="598" height="144" rx="12" fill="#0D1117" stroke="#1F6FEB" stroke-width="1.5"/>
-  <text x="32" y="28" fill="#58A6FF" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">TODAY'S THOUGHT  ·  Dec 16, 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="122" viewBox="0 0 600 122" role="img" aria-label="Today's Thought: Focus on the fundamentals; frameworks come and go. - Anonymous">
+  <rect x="1" y="1" width="598" height="120" rx="12" fill="#0D1117" stroke="#1F6FEB" stroke-width="1.5"/>
+  <text x="32" y="28" fill="#58A6FF" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">TODAY'S THOUGHT  ·  Dec 17, 2026</text>
   <text fill="#C9D1D9" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="17" font-style="italic" font-weight="500">
-    <tspan x="32" y="54">&quot;Design is not just what it looks like and feels like.</tspan>
-    <tspan x="32" y="78">Design is how it works.&quot;</tspan>
+    <tspan x="32" y="54">&quot;Focus on the fundamentals; frameworks come and go.&quot;</tspan>
   </text>
-  <text x="568" y="120" text-anchor="end" fill="#38BDF8" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="14" font-weight="700">— Steve Jobs</text>
+  <text x="568" y="96" text-anchor="end" fill="#38BDF8" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="14" font-weight="700">— Anonymous</text>
 </svg>
